@@ -6,7 +6,7 @@ import FoodPartnerRegister from '../pages/auth/FoodPartnerRegister'
 import FoodPartnerLogin from '../pages/auth/FoodPartnerLogin'
 import ChooseRegister from '../pages/auth/ChooseRegister';
 import Home from '../pages/general/Home';
-import BottomNav from '../components/ButtomNav';
+import BottomNav from '../components/ButtomNav'; 
 import CreateFood from '../pages/food-partner/CreateFood';
 import Saved from '../pages/general/Saved';
 import Profile from '../pages/food-partner/Profile';
